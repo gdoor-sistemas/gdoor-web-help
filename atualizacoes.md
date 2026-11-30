@@ -2,7 +2,7 @@
 title: Atualizações
 description: Confira as últimas atualizações que deixaram o Gweb ainda mais robusto e funcional
 published: true
-date: 2026-11-26T12:29:17.922Z
+date: 2026-11-30T13:58:49.869Z
 tags: novidades
 editor: markdown
 dateCreated: 2021-06-28T18:13:29.393Z
@@ -12,9 +12,9 @@ dateCreated: 2021-06-28T18:13:29.393Z
 
 Em **2026** já foram implementados:
 - Novidades: 61
-- Ajustes: 231
+- Ajustes: 232
 
-**Total: 292**
+**Total: 293**
 
 --- 
 
@@ -29,6 +29,12 @@ ir para [2022](#h-2022) {.goto}
 ir para [2021](#h-2021) {.goto}
 
 ---
+# 30/11/2026
+f2.35.21, b4.0.45 {.versions}
+
+## Ajustes
+- Ajustada a exibição dos campos que dependiam do preenchimento correto do campo “tipo de documento”.
+
 # 26/11/2026
 b4.0.44 {.versions}
 
