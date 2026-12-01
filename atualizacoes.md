@@ -2,7 +2,7 @@
 title: Atualizações
 description: Confira as últimas atualizações que deixaram o Gweb ainda mais robusto e funcional
 published: true
-date: 2026-11-30T14:01:25.690Z
+date: 2026-12-01T11:38:16.136Z
 tags: novidades
 editor: markdown
 dateCreated: 2021-06-28T18:13:29.393Z
@@ -11,10 +11,10 @@ dateCreated: 2021-06-28T18:13:29.393Z
 ## Sumário
 
 Em **2026** já foram implementados:
-- Novidades: 61
+- Novidades: 62
 - Ajustes: 232
 
-**Total: 293**
+**Total: 294**
 
 --- 
 
@@ -29,6 +29,12 @@ ir para [2022](#h-2022) {.goto}
 ir para [2021](#h-2021) {.goto}
 
 ---
+# 01/12/2026
+b4.0.46 {.versions}
+
+## Novidades
+- Alterado leiatute do DANF-e para atender a NT NF-e 2026.010 (IBS/CBS/IS).
+
 # 30/11/2026
 f2.35.21, b4.0.45 {.versions}
 
