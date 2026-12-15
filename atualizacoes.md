@@ -2,7 +2,7 @@
 title: Atualizações
 description: Confira as últimas atualizações que deixaram o Gweb ainda mais robusto e funcional
 published: true
-date: 2026-12-15T11:33:10.270Z
+date: 2026-12-15T11:34:03.933Z
 tags: novidades
 editor: markdown
 dateCreated: 2021-06-28T18:13:29.393Z
