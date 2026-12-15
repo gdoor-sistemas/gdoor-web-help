@@ -2,7 +2,7 @@
 title: Atualizações
 description: Confira as últimas atualizações que deixaram o Gweb ainda mais robusto e funcional
 published: true
-date: 2026-12-01T11:38:39.980Z
+date: 2026-12-15T11:33:10.270Z
 tags: novidades
 editor: markdown
 dateCreated: 2021-06-28T18:13:29.393Z
@@ -11,10 +11,10 @@ dateCreated: 2021-06-28T18:13:29.393Z
 ## Sumário
 
 Em **2026** já foram implementados:
-- Novidades: 62
+- Novidades: 63
 - Ajustes: 232
 
-**Total: 294**
+**Total: 295**
 
 --- 
 
@@ -29,8 +29,14 @@ ir para [2022](#h-2022) {.goto}
 ir para [2021](#h-2021) {.goto}
 
 ---
-# 01/12/2026
+# 15/12/2026
 b4.0.46 {.versions}
+
+## Novidades
+- Produtos sem código de barras cadastrado, ou com SEM GTIN, passam a sair com um código de barras gerado pelo código interno do produto (ou da variação, em produtos com grade), permitindo a leitura no PDV. Produtos com código de barras cadastrado continuam como antes.
+
+# 01/12/2026
+f2.35.22, b4.0.47 {.versions}
 
 ## Novidades
 - Alterado leiatute do DANF-e para atender a NT NF-e 2026.010 (IBS/CBS/IS).
