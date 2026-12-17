@@ -2,7 +2,7 @@
 title: Atualizações
 description: Confira as últimas atualizações que deixaram o Gweb ainda mais robusto e funcional
 published: true
-date: 2026-12-15T11:34:03.933Z
+date: 2026-12-17T17:16:49.591Z
 tags: novidades
 editor: markdown
 dateCreated: 2021-06-28T18:13:29.393Z
@@ -29,6 +29,12 @@ ir para [2022](#h-2022) {.goto}
 ir para [2021](#h-2021) {.goto}
 
 ---
+# 17/12/2026
+b4.0.51, f2.35.24 {.versions}
+
+## Novidades
+- Identificador de pedidos realizados pelo gped e sincronizados para o gweb.
+
 # 15/12/2026
 b4.0.46 {.versions}
 
