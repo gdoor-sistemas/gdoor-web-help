@@ -2,7 +2,7 @@
 title: Atualizações
 description: Confira as últimas atualizações que deixaram o Gweb ainda mais robusto e funcional
 published: true
-date: 2026-12-17T17:16:49.591Z
+date: 2026-12-17T17:17:25.330Z
 tags: novidades
 editor: markdown
 dateCreated: 2021-06-28T18:13:29.393Z
@@ -11,10 +11,10 @@ dateCreated: 2021-06-28T18:13:29.393Z
 ## Sumário
 
 Em **2026** já foram implementados:
-- Novidades: 63
+- Novidades: 64
 - Ajustes: 232
 
-**Total: 295**
+**Total: 296**
 
 --- 
 
